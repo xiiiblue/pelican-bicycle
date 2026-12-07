@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>沿海骑行 · 鹈鹕</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#95dcd9;color:#203851}svg{display:block;width:100vw;height:100vh;height:100dvh}nav{position:absolute;bottom:max(4vh,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;background:#fff8df;border:2px solid #203851;border-radius:40px;padding:5px;box-shadow:0 4px #203851}button{border:none;background:none;color:inherit;font:bold 15px system-ui;cursor:pointer;border-radius:30px;height:38px;width:49px}button:hover{background:#f8dda2}button[aria-pressed=true]{background:#203851;color:white}#play{background:#ff7958;width:38px;margin-right:6px}
+</style>
+<svg id="scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="戴红围巾的白鹈鹕骑着红色自行车，沿海边公路前行">
+<defs>
+<linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#78d1dc"/><stop offset="1" stop-color="#ffeab6"/></linearGradient>
+<path id="cloud" fill="#fff9dc" d="M0 0Q8-13 37-12Q49-39 77-28C95-80 157-66 166-30Q197-36 205-12Q245-11 254 0Z"/>
+<path id="gull" fill="none" stroke="#397587" stroke-width="3" d="M-17-5Q-6-7 0 2Q6-8 19-9"/>
+<g id="boat"><path fill="#fff9df" d="M0-50V-4H-25Z"/><path fill="#ff7859" d="M4-39V-4H20Z"/><path fill="#31677c" d="M-25 0H24L15 7H-18Z"/></g>
+<g id="cape">
+<path fill="#509398" d="M0 0L60-26L98-33L120-60L208-63L238-43L265-38L285-14L335 0Z"/>
+<path fill="#87b99b" d="M60-26L120-60L208-63L238-43L167-52L134-36Z"/>
+<path fill="#fff8da" d="M149-58L155-126H173L179-58Z"/>
+<path fill="#ed694c" d="M152-92L154-111H174L176-92Z M149-58L151-74H177L179-58Z M148-140L164-152L180-140Z"/>
+<path fill="#315872" d="M154-140H174V-125H154Z"/><path stroke="#315872" stroke-width="5" d="M150-126H178"/><circle cx="164" cy="-133" r="4" fill="#ffd266"/>
+</g>
+<g id="grass"><path fill="#237c79" d="M0 0Q-4-36-33-45Q-20-13 0 0Q-9-47 12-62Q15-31 0 0Q19-41 43-33Q30-12 0 0"/><path stroke="#407d66" stroke-width="3" d="M0 0L-12-55M0 0L28-46"/><circle cx="-12" cy="-55" r="7" fill="#ff7856"/><circle cx="28" cy="-46" r="6" fill="#ffce4e"/></g>
+<g id="wheel" fill="none"><circle r="88" stroke="#203851" stroke-width="14"/><circle r="82" stroke="#ffedbf" stroke-width="6"/><circle r="78" stroke="#203851" stroke-width="2"/><g id="spokes"/><path stroke="#ffab32" stroke-width="7" d="M0-63v16M0 63V47"/><circle r="10" fill="#fff5d8" stroke="#203851" stroke-width="4"/></g>
+<path id="frame" d="M445 535L530 414L584 535H445M530 414L698 404M709 437L584 535M694 394L720 470Q736 516 765 535"/>
+<g id="foot" stroke="#203851" stroke-width="4"><rect x="-19" y="-4" width="40" height="9" rx="4" fill="#284860"/><path fill="#ff993c" d="M-23-5Q-28-14-13-21Q-5-23 3-16L26-11Q34-6 26-4Z"/><path stroke-width="2" d="M12-10L19-6"/></g>
+</defs>
+<path fill="#78d1dc" d="M-9999-9999H9999V0H-9999Z"/><path fill="url(#sky)" d="M-9999 0H9999V405H-9999Z"/>
+<g id="sun"><circle r="96" fill="#ffefae" opacity=".45"/><circle r="79" fill="#ffdd72"/></g>
+<g id="air"/><path fill="#45b5be" d="M-9999 402H9999V570H-9999Z"/><g id="sea"/>
+<path fill="#a5d8ad" d="M-9999 510H9999V570H-9999Z"/><g id="verge"/>
+<path fill="#f3b878" d="M-9999 552H9999V9999H-9999Z"/><path stroke="#fff1c9" stroke-width="6" d="M-9999 569H9999"/><g id="road"/>
+<ellipse cx="605" cy="631" rx="270" ry="13" fill="#a85638" opacity=".32"/>
+<g stroke="#203851" stroke-width="5" fill="none">
+<use href="#wheel" x="445" y="535" stroke="none"/><use href="#wheel" x="765" y="535" stroke="none"/>
+<g id="far"/>
+<path stroke-width="11" d="M532 416L516 379M696 400L680 353H726Q749 355 735 378L720 384"/>
+<path stroke="#bde2dc" stroke-width="5" d="M532 416L516 379M696 400L680 353H726Q749 355 735 378L720 384"/>
+<path stroke-width="12" d="M735 378L720 384M686 353H711"/>
+<path stroke-width="2" d="M734 363Q775 398 717 455"/>
+<path fill="#254761" d="M480 374Q490 395 518 385L555 379Q566 367 545 368L484 364Z"/>
+<use href="#frame" stroke-width="17"/><use href="#frame" stroke="#f25843" stroke-width="10"/>
+<path stroke="#ffbc7d" stroke-width="3" d="M549 411L683 403M624 501L696 444"/>
+<path stroke="#fff3ca" stroke-width="10" stroke-linecap="butt" d="M655 479l12-9m5-4l6-5"/>
+<path stroke-width="3" d="M445 523L584 507A28 28 0 0 1 584 563L445 547A12 12 0 0 1 445 523"/>
+<circle cx="584" cy="535" r="25" fill="#fff1c9"/><circle cx="584" cy="535" r="16" fill="#487080"/>
+<g id="near"/>
+<g id="bird" fill="#fffbee">
+<path d="M407 300Q461 309 498 278Q535 254 574 261C618 263 559 195 593 154L569 158Q583 139 609 135L585 127Q609 120 631 130C670 124 691 155 673 190Q655 209 633 201C621 226 674 271 638 326C607 383 503 398 451 350L416 336L437 332Q414 319 407 300Z"/>
+<path stroke="none" fill="#c4dfe2" d="M436 318Q508 365 574 349Q623 337 643 302C630 369 513 407 453 348L427 337L447 332Z"/>
+<path fill="#29445e" d="M499 311Q468 317 419 303Q434 321 458 329L438 329Q466 347 504 343"/>
+<path id="tail" fill="#f25243"/>
+<path fill="#f95746" d="M584 232Q606 244 638 224L646 245Q617 266 586 254Z"/>
+<path stroke="#ffac76" stroke-width="3" d="M601 245Q619 247 633 237"/>
+<circle cx="584" cy="242" r="13" fill="#e94639"/>
+<path fill="#ffa43e" d="M649 182Q684 284 811 193Z"/>
+<path fill="none" stroke="#ffd479" stroke-width="5" d="M683 211Q710 232 750 217"/>
+<path fill="#ffcf50" d="M646 181Q653 167 673 169L809 181Q828 183 817 204L809 194Q705 196 646 181Z"/>
+<path stroke="#fff2ac" stroke-width="3" d="M680 176L795 185"/>
+<ellipse cx="621" cy="186" rx="13" ry="7" fill="#ffb597" stroke="none"/>
+<g id="eye" stroke="none"><circle cx="641" cy="159" r="11" fill="#203851"/><circle cx="645" cy="155" r="3.6" fill="white"/></g>
+<path fill="none" stroke-width="3" d="M628 143Q635 138 642 141"/>
+</g>
+<g id="wing"><path fill="#fffbee" d="M521 299C535 266 577 278 609 303Q648 331 697 340Q718 345 703 356Q693 361 674 354Q675 366 643 358Q641 370 604 357C551 351 508 329 521 299Z"/>
+<path fill="#c4dfe2" stroke="none" d="M524 311Q543 337 611 343L700 352Q692 357 671 350Q674 363 640 354Q642 366 604 354Q531 343 524 311"/>
+<path stroke-width="3" d="M674 354L642 343M643 358L613 348M541 303Q546 317 564 315Q569 326 587 324"/></g>
+</g>
+</svg>
+<nav aria-label="播放控制"><button id="play"></button><button data-v=".5">0.5×</button><button data-v="1" aria-pressed="true">1×</button><button data-v="2">2×</button></nav>
+<script>
+const $=id=>document.getElementById(id),tr=(id,v)=>$(id).setAttribute('transform',v),move=(x,y=0)=>'translate('+x+' '+y+')',use=(id,x,y,s=1)=>'<use href="#'+id+'" transform="'+move(x,y)+' scale('+s+')"/>'
+let seed=57,r=n=>(seed=seed*16807%2147483647)/2147483647*n
+function repeat(n,f){return Array.from({length:n},(_,i)=>f(i)).join('')}
+function tile(id,art){$(id).innerHTML='<g id="'+id+'Tile">'+art+'</g>'+[-3,-2,-1,1,2,3,4].map(i=>use(id+'Tile',1600*i,0)).join('')}
+tile('air',use('cloud',48,181)+use('cloud',366,95,.55)+use('cloud',904,250,.82)+use('cloud',1290,137)+use('gull',332,248)+use('gull',378,221,.7)+use('gull',1090,134))
+tile('sea',use('cape',34,405)+use('boat',980,427)+use('boat',1260,413,.55)+repeat(85,()=>'<path stroke="#b1ece0" stroke-width="3" d="M'+r(1600)+' '+(414+r(93))+'h'+(8+r(52))+'"/>'))
+tile('verge',repeat(20,i=>'<ellipse fill="#74b993" cx="'+80*i+'" cy="548" rx="75" ry="'+(15+r(25))+'"/>'+use('grass',80*i+r(50),554,.3+r(.68))))
+tile('road',repeat(8,i=>'<path stroke="#fff1c9" stroke-width="8" d="M'+200*i+' 692h104"/>')+repeat(80,()=>'<path stroke="#dc9965" stroke-width="3" d="M'+r(1600)+' '+(580+r(220))+'h'+(3+r(17))+'"/>'))
+$('spokes').innerHTML=repeat(8,i=>'<path stroke="#345569" stroke-width="1.6" d="M0-78V78" transform="rotate('+22.5*i+')"/>')
+function resize(){let ratio=innerWidth/innerHeight,h=Math.max(800,590/ratio),w=h*ratio;$('scene').setAttribute('viewBox',[605-w/2,400-h/2,w,h].join(' '));tr('sun',move(605+Math.min(w*.32,390),w<850?65:188))}
+window.onresize=resize;resize()
+for(let id of ['near','far'])$(id).innerHTML='<path stroke-width="10"/><path stroke-width="20"/><path stroke="'+(id==='near'?'#ffac44':'#d98038')+'" stroke-width="12"/><use href="#foot"/>'
+function leg(id,a,b){
+ let x=584+51*Math.cos(a),y=535+51*Math.sin(a),dx=x-13-555,dy=y-16-352-b,d=Math.hypot(dx,dy),k=Math.sqrt(114**2-d*d/4)/d
+ let p=$(id).children,L='M555 '+(352+b)+'l'+(dx/2+dy*k)+' '+(dy/2-dx*k)+'L'+(x-13)+' '+(y-16)
+ p[0].setAttribute('d','M584 535L'+x+' '+y)
+ for(let i of [1,2])p[i].setAttribute('d',L)
+ p[3].setAttribute('transform',move(x,y))
+}
+let t=0,last=0,speed=1,on=!matchMedia('(prefers-reduced-motion: reduce)').matches
+function draw(){
+ let a=t*4.4+.7,b=3*Math.sin(2*a),d=t*627
+ for(let [id,f] of Object.entries({air:.035,sea:.09,verge:.76,road:1}))tr(id,move(-(d*f%1600)))
+ tr('wheel','rotate('+d/95*180/Math.PI+')')
+ leg('near',a,b);leg('far',a+Math.PI,b)
+ tr('bird',move(0,b));tr('wing','rotate('+(-b/3)+' 699 350)')
+ tr('eye','translate(0 159) scale(1 '+Math.min(1,.12+Math.abs(t%3.8-2)*12)+') translate(0 -159)')
+ let u=13*Math.sin(t*10),v=12*Math.cos(t*10)
+ $('tail').setAttribute('d',`M583 238 C540 208 514 ${257+v} 452 ${226+u} l11 16 -18 5 C509 ${283+v} 542 231 582 251Z`)
+}
+function tick(now){if(on){t+=Math.min(.04,(now-last)/1000)*speed;draw()}last=now;requestAnimationFrame(tick)}
+function label(){$('play').textContent=on?'❚❚':'▶';$('play').setAttribute('aria-label',on?'暂停':'播放')}
+$('play').onclick=()=>{on=!on;label()}
+const buttons=document.querySelectorAll('[data-v]')
+buttons.forEach(btn=>btn.onclick=()=>{speed=+btn.dataset.v;buttons.forEach(b=>b.setAttribute('aria-pressed',b===btn))})
+label();draw();requestAnimationFrame(tick)
+</script></html>
